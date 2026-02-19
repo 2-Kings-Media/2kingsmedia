@@ -1,16 +1,23 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-gold: #f3d216;
-  --color-gold-dark: #8a7501;
-  --color-gold-light: #fce96a;
+  /* Champagne gold palette */
+  --color-gold: #c9a84c;
+  --color-gold-dark: #a08536;
+  --color-gold-light: #dfc06e;
+
+  /* Surfaces */
   --color-surface: #111111;
-  --color-surface-light: #1a1a1a;
-  --color-surface-lighter: #222222;
+  --color-surface-light: #161616;
+  --color-surface-lighter: #1e1e1e;
+
+  /* Base */
   --color-background: #0a0a0a;
   --color-foreground: #ededed;
+
+  /* Fonts */
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-playfair);
 }
 
 html {
@@ -30,7 +37,7 @@ body {
 
 /* Gold gradient text utility */
 .text-gradient-gold {
-  background: linear-gradient(135deg, #f3d216, #fce96a, #f3d216);
+  background: linear-gradient(135deg, #c9a84c, #dfc06e, #c9a84c);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -38,11 +45,18 @@ body {
 
 /* Subtle glow effect */
 .glow-gold {
-  box-shadow: 0 0 40px rgba(243, 210, 22, 0.15);
+  box-shadow: 0 0 60px rgba(201, 168, 76, 0.1);
 }
 
 /* Divider line */
 .divider-gold {
-  height: 2px;
-  background: linear-gradient(90deg, transparent, #f3d216, transparent);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.4), transparent);
+}
+
+/* Glass card */
+.glass {
+  background: rgba(22, 22, 22, 0.6);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }

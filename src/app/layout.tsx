@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Geist, Playfair_Display } from "next/font/google";
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -7,24 +9,30 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
+const playfair = Playfair_Display({
+  variable: "--font-playfair",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
   title: "2 Kings Media | Veteran Owned. Community Driven.",
   description:
-    "Black- and veteran-owned media firm strengthening communities through strategic storytelling, marketing, and business consulting.",
+    "Full-service media company delivering web development, branding, video production, and strategic storytelling for organizations that strengthen communities.",
   keywords: [
-    "media",
-    "marketing",
-    "storytelling",
+    "media company",
+    "web development",
+    "branding",
+    "video production",
     "veteran owned",
     "community",
-    "consulting",
     "nonprofit",
     "small business",
+    "Henderson NC",
   ],
   openGraph: {
     title: "2 Kings Media | Veteran Owned. Community Driven.",
     description:
-      "Strategic storytelling and media services for nonprofits, small businesses, and public organizations.",
+      "Full-service media company delivering web development, branding, video production, and strategic storytelling.",
     type: "website",
     url: "https://2kingsmedia.com",
   },
@@ -37,7 +45,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <body className={`${geistSans.variable} antialiased`}>{children}</body>
+      <body
+        className={`${geistSans.variable} ${playfair.variable} antialiased`}
+      >
+        <Navbar />
+        <main>{children}</main>
+        <Footer />
+      </body>
     </html>
   );
 }
