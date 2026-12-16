@@ -36,6 +36,20 @@ export default function ContactInfo() {
 
           <div className="flex items-start gap-4">
             <div className="rounded-lg bg-gold/10 p-2.5 text-gold">
+              <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+              </svg>
+            </div>
+            <div>
+              <div className="text-sm font-medium text-white/80">Phone</div>
+              <a href="tel:+19193168794" className="text-sm text-gold hover:text-gold-light">
+                +1 (919) 316-8794
+              </a>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-4">
+            <div className="rounded-lg bg-gold/10 p-2.5 text-gold">
               <svg
                 className="h-5 w-5"
                 fill="none"
@@ -58,6 +72,7 @@ export default function ContactInfo() {
             <div>
               <div className="text-sm font-medium text-white/80">Location</div>
               <div className="text-sm text-white/40">Henderson, NC</div>
+              <div className="text-xs text-white/30">Serving the Triangle &amp; surrounding communities</div>
             </div>
           </div>
 
@@ -97,7 +112,7 @@ export default function ContactInfo() {
         <h3 className="mb-6 font-serif text-lg font-semibold">Follow Us</h3>
         <div className="flex gap-3">
           <a
-            href="https://facebook.com/2kingsmedia"
+            href="https://www.facebook.com/profile.php?id=61558052639828"
             target="_blank"
             rel="noopener noreferrer"
             className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 text-white/40 transition-all hover:border-gold/30 hover:text-gold"
@@ -108,7 +123,7 @@ export default function ContactInfo() {
             </svg>
           </a>
           <a
-            href="https://instagram.com/2kingsmedia"
+            href="https://instagram.com/unk_el_roy252"
             target="_blank"
             rel="noopener noreferrer"
             className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 text-white/40 transition-all hover:border-gold/30 hover:text-gold"

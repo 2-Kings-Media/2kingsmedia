@@ -90,8 +90,19 @@ export default function Footer() {
                   info@2kingsmedia.com
                 </a>
               </li>
+              <li>
+                <a
+                  href="tel:+19193168794"
+                  className="text-sm text-white/40 transition-colors hover:text-gold"
+                >
+                  +1 (919) 316-8794
+                </a>
+              </li>
               <li className="text-sm text-white/40">
                 Henderson, NC
+              </li>
+              <li className="text-xs text-white/25">
+                Serving the Triangle &amp; surrounding communities
               </li>
               <li className="text-sm text-white/40">
                 Mon &ndash; Fri: 9 AM &ndash; 5 PM
@@ -101,7 +112,7 @@ export default function Footer() {
             {/* Social */}
             <div className="mt-6 flex gap-3">
               <a
-                href="https://facebook.com/2kingsmedia"
+                href="https://www.facebook.com/profile.php?id=61558052639828"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-white/40 transition-all hover:border-gold/30 hover:text-gold"
@@ -112,7 +123,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://instagram.com/2kingsmedia"
+                href="https://instagram.com/unk_el_roy252"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-white/40 transition-all hover:border-gold/30 hover:text-gold"

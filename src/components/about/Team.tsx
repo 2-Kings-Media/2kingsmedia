@@ -3,24 +3,24 @@ import FadeUp from "@/components/ui/FadeUp";
 
 const team = [
   {
-    name: "Stephen Wolf",
-    role: "Co-Founder & Web/Tech Lead",
+    name: "Roy Brown Jr.",
+    role: "Owner & General Manager",
     description:
-      "Veteran, technologist, and builder. Leads web development, technology strategy, and digital infrastructure for 2KM and its clients.",
-    initials: "SW",
+      "U.S. Navy veteran, Certified Peer Support Specialist, and community connector. Roy leads all creative direction, client relationships, photography, and video — bringing a veteran's precision and a storyteller's heart to every project. Instagram: @unk_el_roy252",
+    initials: "RB",
   },
   {
-    name: "Roy Brown Jr.",
-    role: "Co-Founder & Community/Content Lead",
+    name: "Stephen Wolf",
+    role: "Web & Technology Partner",
     description:
-      "Veteran, storyteller, and community connector. Leads content strategy, community engagement, and client relationships.",
-    initials: "RB",
+      "Technologist and builder. Handles web development, digital infrastructure, and technology strategy for 2KM and its clients.",
+    initials: "SW",
   },
   {
     name: "Creative Network",
     role: "On-Call Photographers & Specialists",
     description:
-      "A curated roster of photographers, videographers, and creative specialists we bring in for event coverage, editorial shoots, and specialized projects.",
+      "A curated roster of photographers, videographers, and creative specialists brought in for event coverage, editorial shoots, and specialized projects.",
     initials: "CN",
   },
 ];

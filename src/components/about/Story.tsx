@@ -2,9 +2,9 @@ import SectionHeader from "@/components/ui/SectionHeader";
 import FadeUp from "@/components/ui/FadeUp";
 
 const stats = [
-  { value: "2019", label: "Founded" },
+  { value: "1K+", label: "Followers" },
   { value: "50+", label: "Projects Delivered" },
-  { value: "4", label: "Counties Served" },
+  { value: "Triangle", label: "& Surrounding" },
 ];
 
 export default function Story() {
@@ -20,21 +20,23 @@ export default function Story() {
               align="left"
             />
             <p className="mt-6 text-lg leading-relaxed text-white/50">
-              2 Kings Media was born from a simple belief: the organizations that
-              serve our communities deserve world-class media support. Founded by
-              two veterans in Henderson, North Carolina, we set out to bridge the
-              gap between mission-driven organizations and the storytelling they
-              need to thrive.
+              2 Kings One City Media & Marketing, LLC is led by Roy Brown Jr. —
+              a U.S. Navy veteran and Certified Peer Support Specialist based in
+              Henderson, North Carolina. He started with a simple belief: the
+              organizations that serve our communities deserve world-class media
+              support.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-white/50">
-              What started with covering local festivals for a community action
-              agency grew into a full-service media company — web development,
-              branding, video production, and strategic content for nonprofits,
-              small businesses, and public organizations across the region.
+              The work runs from family celebrations and church events to
+              community and workforce-development partnerships — including Job
+              Corps and YouthBuild programs and rural forum events across the
+              region. Whatever the shoot, the approach is the same: show up
+              prepared, capture it honestly, and deliver media the community can
+              be proud of.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-white/50">
-              We bring a veteran&apos;s discipline, a creative&apos;s eye, and a
-              community advocate&apos;s heart to every project. Because every
+              A veteran&apos;s discipline, a creative&apos;s eye, and a
+              community advocate&apos;s heart in every frame. Because every
               story worth telling deserves to be told right.
             </p>
           </FadeUp>
