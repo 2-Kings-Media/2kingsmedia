@@ -41,8 +41,8 @@ export default function Navbar() {
           <Image
             src="/logo-crown.png"
             alt="2 Kings Media crown logo"
-            width={72}
-            height={72}
+            width={74}
+            height={52}
             className="mix-blend-luminosity brightness-110"
           />
           <span className="font-serif text-2xl font-bold tracking-tight">
