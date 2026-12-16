@@ -84,7 +84,7 @@ const ROY_EMAIL = "info@2kingsmedia.com";
 // Once 2kingsmedia.com is verified in Resend dashboard → switch to:
 // "2 Kings Media <noreply@2kingsmedia.com>"
 // Until then, Resend's onboarding domain works for testing:
-const FROM_EMAIL = "2 Kings Media <onboarding@resend.dev>";
+const FROM_EMAIL = "2 Kings Media <noreply@2kingsmedia.com>";
 
 export async function POST(req: Request) {
   try {
