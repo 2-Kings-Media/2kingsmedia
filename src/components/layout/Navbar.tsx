@@ -43,7 +43,7 @@ export default function Navbar() {
             alt="2 Kings Media crown logo"
             width={74}
             height={52}
-            className="mix-blend-luminosity brightness-110"
+            className=""
           />
           <span className="font-serif text-2xl font-bold tracking-tight">
             <span className="text-gold">2 Kings</span>{" "}
